@@ -5,6 +5,8 @@ import { SolutionsSection } from '@/components/sections/solutions-section'
 import { ServicesSection } from '@/components/sections/services-section'
 import { AboutSection } from '@/components/sections/about-section'
 import { WhyChooseSection } from '@/components/sections/why-choose-section'
+import { ContactSection } from '@/components/sections/contact-section'
+import { FloatingWhatsApp } from '@/components/ui/floating-whatsapp'
 
 export default function Page() {
   return (
@@ -16,8 +18,10 @@ export default function Page() {
         <ServicesSection />
         <AboutSection />
         <WhyChooseSection />
+        <ContactSection />
       </main>
       <Footer />
+      <FloatingWhatsApp />
     </>
   )
 }
