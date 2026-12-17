@@ -19,6 +19,27 @@ const serviceSchema = z.object({
   status: z.enum(['draft', 'published']).default('published'),
 })
 
+const aboutSchema = z.object({
+  title: z.string().min(2),
+  description: z.string().min(8),
+  order: z.number().int().positive(),
+  status: z.enum(['draft', 'published']).default('published'),
+})
+
+const advantageSchema = z.object({
+  title: z.string().min(2),
+  icon: z.enum(['personalized', 'expertise', 'performance', 'partnership', 'support', 'quality']),
+  order: z.number().int().positive(),
+  status: z.enum(['draft', 'published']).default('published'),
+})
+
+const processStepSchema = z.object({
+  title: z.string().min(2),
+  icon: z.enum(['analysis', 'design', 'development', 'support']),
+  order: z.number().int().positive(),
+  status: z.enum(['draft', 'published']).default('published'),
+})
+
 export default defineConfig({
   collections: {
     solutions: defineCollection({
@@ -32,6 +53,24 @@ export default defineConfig({
       body: false,
       titleField: 'title',
       schema: serviceSchema,
+    }),
+    about: defineCollection({
+      label: 'À propos',
+      body: false,
+      titleField: 'title',
+      schema: aboutSchema,
+    }),
+    advantages: defineCollection({
+      label: 'Pourquoi choisir FKI GROUP ?',
+      body: false,
+      titleField: 'title',
+      schema: advantageSchema,
+    }),
+    process: defineCollection({
+      label: 'Étapes de réalisation',
+      body: false,
+      titleField: 'title',
+      schema: processStepSchema,
     }),
   },
 })
