@@ -27,7 +27,7 @@ export function IntroSection() {
         </div>
         <div className="hero-bottom">
           <span>INGÉNIERIE LOGICIELLE &amp; SOLUTIONS DIGITALES</span>
-          <span>01 — 03</span>
+          <span>FKI GROUP · TUNISIE</span>
         </div>
       </section>
       <section className="intro-strip" id="expertises" aria-label="Notre approche">

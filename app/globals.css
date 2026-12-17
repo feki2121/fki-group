@@ -93,7 +93,7 @@ a { color: inherit; text-decoration: none; }
 .orbit-one { box-shadow: 0 0 0 38px #ffffff66, 0 0 0 39px #0866d91b, 0 0 0 77px #ffffff55, 0 0 0 78px #0866d915; }
 .orbit-two { width: 245px; transform: rotate(48deg) scaleY(.72); border-color: #39a5ff75; }
 .art-core { display: flex; width: 124px; height: 124px; flex-direction: column; align-items: center; justify-content: center; border-radius: 26px; background: linear-gradient(145deg, #0866d9, #39a5ff); color: #ffffff; box-shadow: 0 24px 58px #0866d936; transform: rotate(-6deg); }
-.art-core span:first-child { font-size: 34px; line-height: 1; font-weight: 700; letter-spacing: -.08em; }
+.art-core span:first-child { font-size: 13px; line-height: 1; font-weight: 700; letter-spacing: .08em; }
 .art-core span:last-child { margin-top: 5px; font: 10px var(--font-mono), monospace; letter-spacing: .18em; }
 .art-caption { position: absolute; right: 0; bottom: 36px; display: flex; align-items: center; gap: 9px; color: #58708e; font: 10px var(--font-mono), monospace; letter-spacing: .1em; }
 .status-dot { width: 7px; height: 7px; border-radius: 50%; background: #39a5ff; box-shadow: 0 0 0 4px #39a5ff20; }
