@@ -16,7 +16,7 @@ export function IntroSection() {
               Des solutions logicielles innovantes pour simplifier votre gestion, optimiser vos processus et accompagner votre croissance.
             </p>
             <div className="hero-actions">
-              <Link className="hero-cta hero-cta-primary" href="#expertises">
+              <Link className="hero-cta hero-cta-primary" href="#solutions">
                 Découvrir nos solutions <ArrowRight aria-hidden="true" size={18} />
               </Link>
               <Link className="hero-cta hero-cta-secondary" href="#contact">

@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 
 const navigation = [
-  { label: 'Expertises', href: '#expertises' },
+  { label: 'Expertises', href: '#solutions' },
   { label: 'À propos', href: '#apropos' },
 ]
 
