@@ -26,7 +26,7 @@ export function FloatingWhatsApp() {
   return (
     <a
       className="floating-whatsapp"
-      href={isConfigured ? `https://wa.me/${phoneNumber}` : '#contact'}
+      href={isConfigured ? `https://wa.me/${phoneNumber}` : '/#contact'}
       aria-label={isConfigured ? 'Contacter FKI GROUP sur WhatsApp' : 'WhatsApp à configurer — accéder au formulaire de contact'}
       title={isConfigured ? 'WhatsApp' : 'Configurez le numéro dans lib/site-config.ts'}
       target={isConfigured ? '_blank' : undefined}

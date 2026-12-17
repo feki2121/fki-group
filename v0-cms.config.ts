@@ -1,11 +1,21 @@
 import { z } from 'zod'
-import { defineCollection, defineConfig } from 'v0-cms/config'
+import { defineCollection, defineConfig, fields } from 'v0-cms/config'
 
 const solutionSchema = z.object({
   title: z.string().min(2),
   description: z.string().min(8),
   icon: z.enum(['commercial', 'finance', 'cabinet', 'interventions', 'voting', 'custom']),
   features: z.array(z.string().min(2)).length(3),
+  problems: z.array(z.string().min(2)).optional().default([]),
+  benefits: z.array(z.string().min(2)).optional().default([]),
+  mainScreenshot: fields.image().optional(),
+  additionalScreenshotOne: fields.image().optional(),
+  additionalScreenshotTwo: fields.image().optional(),
+  technicalInfo: z.array(z.string().min(2)).optional().default([]),
+  faqs: z.array(z.object({
+    question: z.string().min(4),
+    answer: z.string().min(4),
+  })).optional().default([]),
   order: z.number().int().positive(),
   status: z.enum(['draft', 'published']).default('published'),
 })

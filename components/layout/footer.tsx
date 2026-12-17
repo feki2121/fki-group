@@ -4,11 +4,11 @@ import { getSolutions } from '@/lib/solutions'
 import { siteConfig } from '@/lib/site-config'
 
 const footerNavigation = [
-  { label: 'À propos', href: '#apropos' },
-  { label: 'Pourquoi FKI GROUP ?', href: '#why-title' },
-  { label: 'Nos solutions', href: '#solutions' },
-  { label: 'Nos services', href: '#services' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'À propos', href: '/#apropos' },
+  { label: 'Pourquoi FKI GROUP ?', href: '/#why-title' },
+  { label: 'Nos solutions', href: '/#solutions' },
+  { label: 'Nos services', href: '/#services' },
+  { label: 'Contact', href: '/#contact' },
 ]
 
 export async function Footer() {
@@ -50,7 +50,7 @@ export async function Footer() {
           <h2>Solutions</h2>
           <ul>
             {solutions.map((solution) => (
-              <li key={solution.slug}><Link href="#solutions">{solution.title}</Link></li>
+              <li key={solution.slug}><Link href={`/solutions/${solution.slug}`}>{solution.title}</Link></li>
             ))}
           </ul>
         </nav>

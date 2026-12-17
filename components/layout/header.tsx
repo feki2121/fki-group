@@ -2,9 +2,9 @@ import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 
 const navigation = [
-  { label: 'Expertises', href: '#solutions' },
-  { label: 'Services', href: '#services' },
-  { label: 'À propos', href: '#apropos' },
+  { label: 'Expertises', href: '/#solutions' },
+  { label: 'Services', href: '/#services' },
+  { label: 'À propos', href: '/#apropos' },
 ]
 
 export function Header() {
@@ -21,7 +21,7 @@ export function Header() {
               {item.label}
             </Link>
           ))}
-          <Link className="nav-contact" href="#contact">
+          <Link className="nav-contact" href="/#contact">
             Parlons de votre projet <ArrowUpRight aria-hidden="true" size={16} />
           </Link>
         </nav>

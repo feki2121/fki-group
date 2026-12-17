@@ -19,13 +19,14 @@ const iconByType = {
 } satisfies Record<string, LucideIcon>
 
 type SolutionCardProps = {
+  slug: string
   title: string
   description: string
   icon: keyof typeof iconByType
   features: string[]
 }
 
-export function SolutionCard({ title, description, icon, features }: SolutionCardProps) {
+export function SolutionCard({ slug, title, description, icon, features }: SolutionCardProps) {
   const Icon = iconByType[icon]
 
   return (
@@ -41,7 +42,7 @@ export function SolutionCard({ title, description, icon, features }: SolutionCar
         </ul>
       </CardContent>
       <CardFooter className="solution-card-footer">
-        <Link href="#contact" aria-label={`En savoir plus sur ${title}`}>
+        <Link href={`/solutions/${slug}`} aria-label={`En savoir plus sur ${title}`}>
           En savoir plus <ArrowRight aria-hidden="true" size={16} />
         </Link>
       </CardFooter>

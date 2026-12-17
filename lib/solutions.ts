@@ -8,3 +8,10 @@ export async function getSolutions() {
     .sort((a, b) => a.data.order - b.data.order)
     .map((entry) => ({ slug: entry.slug, ...entry.data }))
 }
+
+export type Solution = Awaited<ReturnType<typeof getSolutions>>[number]
+
+export async function getSolutionBySlug(slug: string) {
+  const solutions = await getSolutions()
+  return solutions.find((solution) => solution.slug === slug)
+}
