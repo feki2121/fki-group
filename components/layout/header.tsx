@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react'
 
 const navigation = [
   { label: 'Expertises', href: '#solutions' },
+  { label: 'Services', href: '#services' },
   { label: 'À propos', href: '#apropos' },
 ]
 

@@ -268,3 +268,42 @@ a { color: inherit; text-decoration: none; }
   .solution-card-content { padding: 18px 21px 20px; }
   .solution-card-footer { padding: 16px 21px 18px; }
 }
+
+.services-section { padding: 104px 0 112px; background: #ffffff; }
+.services-inner { width: min(1240px, calc(100% - 64px)); margin: 0 auto; }
+.services-heading { max-width: 700px; margin: 0 auto 48px; text-align: center; }
+.services-eyebrow { margin: 0 0 14px; color: var(--primary); font: 600 11px/1.5 var(--font-mono), monospace; letter-spacing: .13em; text-transform: uppercase; }
+.services-heading h2 { margin: 0; color: var(--foreground); font-size: clamp(34px, 4vw, 50px); line-height: 1.08; letter-spacing: -.055em; font-weight: 600; text-wrap: balance; }
+.services-heading > p:last-child { max-width: 570px; margin: 18px auto 0; color: var(--muted-foreground); font-size: 16px; line-height: 1.65; }
+.services-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.service-card { min-height: 236px; border: 1px solid var(--border); border-radius: 15px; background: #ffffff; box-shadow: 0 8px 24px #061b4208; transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease; }
+.service-card:hover { transform: translateY(-4px); border-color: #0866d94d; box-shadow: 0 18px 38px #061b4212; }
+.service-card-header { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: 25px 23px; }
+.service-card-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 12px; background: #0866d910; color: var(--primary); }
+.service-card-title { color: var(--foreground); font-size: 19px; line-height: 1.25; font-weight: 600; letter-spacing: -.025em; }
+.service-card-description { color: var(--muted-foreground); font-size: 13px; line-height: 1.65; }
+.service-support-panel { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: 42px; margin-top: 48px; padding: 38px; border-radius: 17px; color: #ffffff; background: linear-gradient(118deg, #061b42 0%, #0866d9 100%); }
+.service-support-intro { display: flex; align-items: flex-start; flex-direction: column; }
+.service-support-eyebrow { margin: 0 0 12px; color: #ffffffd6; font: 600 10px/1.5 var(--font-mono), monospace; letter-spacing: .12em; text-transform: uppercase; }
+.service-support-intro h3 { max-width: 360px; margin: 0; color: #ffffff; font-size: clamp(25px, 3vw, 34px); line-height: 1.12; letter-spacing: -.045em; font-weight: 600; }
+.service-contact-link { display: inline-flex; align-items: center; gap: 12px; margin-top: 26px; padding: 14px 17px; border-radius: 5px; color: #061b42; background: #ffffff; font-size: 13px; font-weight: 600; transition: gap 180ms ease, background-color 180ms ease; }
+.service-contact-link:hover { gap: 17px; background: #f5f8ff; }
+.service-support-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: center; gap: 22px 18px; margin: 0; padding: 0; list-style: none; }
+.service-highlight { display: flex; align-items: flex-start; gap: 12px; }
+.service-highlight-icon { width: 38px; height: 38px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid #ffffff55; border-radius: 10px; color: #ffffff; }
+.service-highlight h4 { margin: 0 0 5px; color: #ffffff; font-size: 13px; font-weight: 600; }
+.service-highlight p { margin: 0; color: #ffffffd6; font-size: 11px; line-height: 1.5; }
+@media (max-width: 1040px) { .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .services-section { padding: 76px 0 84px; }
+  .services-inner { width: min(100% - 40px, 600px); }
+  .services-heading { margin-bottom: 34px; text-align: left; }
+  .services-heading h2 { font-size: clamp(34px, 9vw, 44px); }
+  .services-heading > p:last-child { margin-left: 0; font-size: 15px; }
+  .services-grid { grid-template-columns: 1fr; gap: 13px; }
+  .service-card { min-height: auto; }
+  .service-card-header { padding: 23px 21px; }
+  .service-support-panel { grid-template-columns: 1fr; gap: 30px; margin-top: 32px; padding: 25px 22px; }
+  .service-support-intro h3 { max-width: 420px; font-size: 30px; }
+  .service-support-list { grid-template-columns: 1fr; gap: 18px; }
+}

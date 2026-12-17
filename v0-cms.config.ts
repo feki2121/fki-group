@@ -10,6 +10,15 @@ const solutionSchema = z.object({
   status: z.enum(['draft', 'published']).default('published'),
 })
 
+const serviceSchema = z.object({
+  title: z.string().min(2),
+  description: z.string().min(8),
+  icon: z.enum(['web', 'desktop', 'mobile', 'custom', 'maintenance', 'support', 'hosting', 'consulting']),
+  category: z.enum(['development', 'support']),
+  order: z.number().int().positive(),
+  status: z.enum(['draft', 'published']).default('published'),
+})
+
 export default defineConfig({
   collections: {
     solutions: defineCollection({
@@ -17,6 +26,12 @@ export default defineConfig({
       body: false,
       titleField: 'title',
       schema: solutionSchema,
+    }),
+    services: defineCollection({
+      label: 'Services informatiques',
+      body: false,
+      titleField: 'title',
+      schema: serviceSchema,
     }),
   },
 })
